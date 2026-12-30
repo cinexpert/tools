@@ -39,8 +39,8 @@ interface AdapterInterface
     public function sendMessage(
         string $queueUrl,
         string $messageBody,
-        string $messageGroupId = null,
-        string $messageDeduplicationId = null
+        ?string $messageGroupId = null,
+        ?string $messageDeduplicationId = null
     ): AdapterInterface;
 
     /**

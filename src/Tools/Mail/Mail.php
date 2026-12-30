@@ -49,12 +49,12 @@ class Mail
     public const IMAP_MAILBOX_FORMAT_STRING = '{%s:%s/%s/novalidate-cert}';
 
     public function connectToInbox(
-        string $inboxUsername = null,
-        string $inboxPassword = null,
-        string $inboxHost = null,
-        string $inboxEncryption = null,
-        int $inboxPort = null,
-        string $inboxType = null
+        ?string $inboxUsername = null,
+        ?string $inboxPassword = null,
+        ?string $inboxHost = null,
+        ?string $inboxEncryption = null,
+        ?int $inboxPort = null,
+        ?string $inboxType = null
     ): void {
         $this->inboxUsername   = $inboxUsername;
         $this->inboxPassword   = $inboxPassword;

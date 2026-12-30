@@ -62,7 +62,7 @@ trait ConsoleAwareTrait
      * @param bool|null $flag
      * @return self|bool
      */
-    public function verbose(bool $flag = null): self|bool
+    public function verbose(?bool $flag = null): self|bool
     {
         if (is_null($flag)) {
             return $this->verbose;

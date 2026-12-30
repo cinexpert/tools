@@ -70,8 +70,8 @@ class Queue implements ConsoleAwareInterface
     public function sendMessage(
         string $queueUrl,
         string $messageBody,
-        string $messageGroupId = null,
-        string $messageDeduplicationId = null
+        ?string $messageGroupId = null,
+        ?string $messageDeduplicationId = null
     ) {
         // Check first if we are running in a console
         if ($this->getConsole()) {
